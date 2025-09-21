@@ -1,0 +1,11 @@
+
+{
+  "functions": {
+    "api/telegram.py": { "runtime": "python3.11", "maxDuration": 300 },
+    "api/health.py":   { "runtime": "python3.11", "maxDuration": 10 }
+  },
+  "routes": [
+    { "src": "/api/telegram/(.*)", "dest": "/api/telegram.py" },
+    { "src": "/api/health", "dest": "/api/health.py" }
+  ]
+}
